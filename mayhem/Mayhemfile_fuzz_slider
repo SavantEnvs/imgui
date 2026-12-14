@@ -1,0 +1,9 @@
+project: savantenvs/imgui
+target: fuzz-slider
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-slider/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_slider
+    libfuzzer: true
+    timeout: 5

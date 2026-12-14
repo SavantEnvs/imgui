@@ -1,0 +1,9 @@
+project: savantenvs/imgui
+target: fuzz-font-ttf
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-font-ttf/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_font_ttf
+    libfuzzer: true
+    timeout: 5

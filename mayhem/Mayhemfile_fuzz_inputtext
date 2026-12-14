@@ -1,0 +1,9 @@
+project: savantenvs/imgui
+target: fuzz-inputtext
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-inputtext/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_inputtext
+    libfuzzer: true
+    timeout: 5

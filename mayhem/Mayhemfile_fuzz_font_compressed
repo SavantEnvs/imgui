@@ -1,0 +1,9 @@
+project: savantenvs/imgui
+target: fuzz-font-compressed
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-font-compressed/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_font_compressed
+    libfuzzer: true
+    timeout: 5

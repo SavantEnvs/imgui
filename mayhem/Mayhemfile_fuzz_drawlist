@@ -1,0 +1,9 @@
+project: savantenvs/imgui
+target: fuzz-drawlist
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-drawlist/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_drawlist
+    libfuzzer: true
+    timeout: 5
